@@ -20,7 +20,7 @@ sqlx | 200000 | 60 | 5 | 9 | 108 | 1223 | 7198 | 16798.2529816899
 tokio-postgres+deadpool | 200000 | 50 | 5 | 8 | 19 | 1034 | 7267 | 16964.9673424378
   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
-Update by i | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Max | Throughput
+Update by id | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Max | Throughput
 sea-orm | 200000 | 206 | 74 | 350 | 1136 | 1534 | 7354 | 7956.71546785486
 sqlx | 200000 | 189 | 70 | 320 | 1078 | 1538 | 7274 | 7969.71508268579
 tokio-postgres+deadpool | 200000 | 195 | 65 | 620 | 1057 | 1393 | 7731 | 8626.26698
