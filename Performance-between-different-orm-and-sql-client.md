@@ -2,16 +2,16 @@
 
 Language | rust |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | --
-async runtime | tokio |   |   |   |   |   |   |  
-Web Framework | axum |   |   |   |   |   |   |  
+async runtime | tokio 1.28.1|   |   |   |   |   |   |  
+Web Framework | axum 0.6.18|   |   |   |   |   |   |  
 app level pool size | 3000 |   |   |   |   |   |   |  
 system config | ulimit -n 102400 |   |   |   |   |   |   |  
 db rows | 1000_0000 |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
 Offset Limit | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Max | Throughput
-sea-orm | 200000 | 188 | 13 | 1031 | 1071 | 3053 | 9899 | 10509.7214923804
-sqlx | 200000 | 161 | 11 | 1017 | 1049 | 3046 | 7587 | 11759.8635855824
-tokio-postgres+deadpool | 200000 | 61 | 7 | 13 | 95 | 1040 | 7109 | 12894.9065119277
+sea-orm 0.11.3| 200000 | 188 | 13 | 1031 | 1071 | 3053 | 9899 | 10509.7214923804
+sqlx 0.6.3| 200000 | 161 | 11 | 1017 | 1049 | 3046 | 7587 | 11759.8635855824
+tokio-postgres 0.78+deadpool | 200000 | 61 | 7 | 13 | 95 | 1040 | 7109 | 12894.9065119277
   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
 Select by id | # Samples | Average | Median | 90% Line | 95% Line | 99% Line | Max | Throughput
